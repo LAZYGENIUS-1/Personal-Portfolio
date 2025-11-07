@@ -1,0 +1,157 @@
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f5f5f5; 
+    color: #333;
+    line-height: 1.6;
+}
+
+h2 {
+    color: #2c3e50; 
+    margin-bottom: 15px;
+    font-size: 1.8em;
+}
+
+/* Header Section */
+.head {
+    border-radius: 13px;
+    background-color: #ffffff;
+      display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    flex-wrap: wrap;
+    color: white; 
+    border-left: 5px solid #3498db;
+}
+
+.head h2#name {
+    margin: 0;
+    font-size: 2.5em;
+    flex: 1;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.img {
+    flex: 0 0 auto;
+    text-align: center;
+}
+
+.img img {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+
+.img img:hover {
+    transform: scale(1.05); 
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); 
+}
+
+
+
+.About {
+    border-radius: 13px;
+    background-color: #ffffff; 
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #3498db; 
+}
+
+.About p {
+    font-size: 1.1em;
+    margin: 0;
+}
+
+
+.Education {
+    border-radius: 13px;
+    background-color: #ffffff; 
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #3498db; 
+}
+
+.Education p {
+    font-size: 1.1em;
+    margin: 0;
+}
+
+/* Skills and Projects Section */
+.Skill {
+    border-radius: 13px;
+    background-color: #ffffff; 
+    padding: 30px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #3498db; 
+}
+
+.Skill button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.Skill button:hover {
+    background-color: #2980b9; 
+}
+
+.Skill li {
+    list-style-type: none;
+    margin: 10px 0;
+    font-size: 1.1em;
+    padding: 10px;
+    background-color: #ecf0f1; 
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.Skill li:hover {
+    background-color: #bdc3c7; 
+}
+
+.Skill a {
+    color: #3498db; 
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.Skill a:hover {
+    color: #2980b9; 
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .head {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .head h2#name {
+        margin-bottom: 20px;
+    }
+
+    .About, .Education, .Skill {
+        padding: 20px;
+    }
+}
